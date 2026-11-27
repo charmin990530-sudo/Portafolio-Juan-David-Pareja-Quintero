@@ -5,6 +5,13 @@ const user = "charmin990530-sudo";
 const featured = new Map(saved.map((item) => [item.slug, item]));
 let projects = saved,
   pendingProjects = null;
+
+// Proyectos que ya no se muestran en el portafolio.
+const EXCLUDED = new Set([
+  "JAPH",
+  "portafolio-maquillaje-paula",
+  "charmin990530-sudo",
+]);
 function applyPending() {
   if (pendingProjects) {
     projects = pendingProjects;
@@ -35,6 +42,7 @@ async function refreshProjects() {
       if (!Array.isArray(batch)) return;
       for (const repo of batch) {
         if (repo.owner?.login?.toLowerCase() !== user || repo.private) continue;
+        if (EXCLUDED.has(repo.name)) continue;
         const curated = featured.get(repo.name);
         records.push({
           ...curated,
