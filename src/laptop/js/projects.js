@@ -4,6 +4,8 @@ import construmaxPoster from "../../../.laptop-work/media/construmax.jpg";
 import construmaxVideo from "../../../.laptop-work/media/construmax.mp4";
 import mislukitasPoster from "../../../.laptop-work/media/mislukitas-poster.jpg";
 import mislukitasVideo from "../../../.laptop-work/media/mislukitas.mp4";
+import paulaPoster from "../../../.laptop-work/media/paula.jpg";
+import paulaVideo from "../../../.laptop-work/media/paula.mp4";
 
 export const saved = [
   {
@@ -44,5 +46,18 @@ export const saved = [
     demo: "https://bot-de-finanzas.vercel.app/",
     poster: mislukitasPoster,
     video: mislukitasVideo,
+  },
+  {
+    slug: "portafolio-maquillaje-paula",
+    title: "Paula Make-up",
+    category: "Portafolio de maquillaje",
+    description:
+      "Galería de trabajos de maquillaje y selección de productos de Jers Beauty Lab.",
+    language: "TypeScript",
+    year: "2026",
+    url: "https://github.com/charmin990530-sudo/portafolio-maquillaje-paula",
+    demo: "",
+    poster: paulaPoster,
+    video: paulaVideo,
   },
 ];
