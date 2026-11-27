@@ -11,6 +11,7 @@ const EXCLUDED = new Set([
   "JAPH",
   "portafolio-maquillaje-paula",
   "charmin990530-sudo",
+  "Portafolio-Juan-David-Pareja-Quintero",
 ]);
 function applyPending() {
   if (pendingProjects) {
