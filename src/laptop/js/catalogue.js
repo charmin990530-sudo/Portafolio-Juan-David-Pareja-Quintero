@@ -9,7 +9,6 @@ let projects = saved,
 // Proyectos que ya no se muestran en el portafolio.
 const EXCLUDED = new Set([
   "JAPH",
-  "portafolio-maquillaje-paula",
   "charmin990530-sudo",
   "Portafolio-Juan-David-Pareja-Quintero",
 ]);
