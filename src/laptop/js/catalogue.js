@@ -42,7 +42,8 @@ async function refreshProjects() {
       const batch = await res.json();
       if (!Array.isArray(batch)) return;
       for (const repo of batch) {
-        if (repo.owner?.login?.toLowerCase() !== user || repo.private) continue;
+        if (repo.owner?.login?.toLowerCase() !== user) continue;
+        if (repo.private && !featured.has(repo.name)) continue;
         if (EXCLUDED.has(repo.name)) continue;
         const curated = featured.get(repo.name);
         records.push({
