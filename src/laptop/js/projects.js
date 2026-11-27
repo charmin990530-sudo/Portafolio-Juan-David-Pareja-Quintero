@@ -6,6 +6,8 @@ import mislukitasPoster from "../../../.laptop-work/media/mislukitas-poster.jpg"
 import mislukitasVideo from "../../../.laptop-work/media/mislukitas.mp4";
 import paulaPoster from "../../../.laptop-work/media/paula.jpg";
 import paulaVideo from "../../../.laptop-work/media/paula.mp4";
+import botFinanzasPoster from "../../../.laptop-work/media/bot-finanzas-poster.jpg";
+import botFinanzasVideo from "../../../.laptop-work/media/bot-finanzas.mp4";
 
 export const saved = [
   {
@@ -46,6 +48,19 @@ export const saved = [
     demo: "https://bot-de-finanzas.vercel.app/",
     poster: mislukitasPoster,
     video: mislukitasVideo,
+  },
+  {
+    slug: "bot-mis-lukitas",
+    title: "Bot Mis Lukitas",
+    category: "Asistente conversacional",
+    description:
+      "Asistente de finanzas con conversación en español colombiano: entiende frases como «me hice cien lucas en DiDi y tanqueé 40 mil» y responde del saldo, metas y ahorros.",
+    language: "JavaScript",
+    year: "2026",
+    url: "https://github.com/charmin990530-sudo/bot-de-finanzas",
+    demo: "https://bot-de-finanzas.vercel.app/",
+    poster: botFinanzasPoster,
+    video: botFinanzasVideo,
   },
   {
     slug: "portafolio-maquillaje-paula",
