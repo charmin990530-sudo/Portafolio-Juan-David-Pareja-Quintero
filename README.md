@@ -1,35 +1,26 @@
-# Portafolio de Juan David — Laptop Dive
+# Portafolio de Juan David Pareja
 
-Experiencia web personal de Juan David Pareja Quintero, desarrollador web full stack en Bogotá. El portafolio es una **laptop** interactiva construida con HTML, CSS y JavaScript puro: una laptop que presenta el estudio y recorre los proyectos publicados en GitHub.
+Portafolio personal de desarrollo web. Un cajón de proyectos chiquitos, con actitud de laptop retro.
 
-## Stack
+## Proyectos
 
-- HTML, CSS y JavaScript moderno (ES modules).
-- Sin frameworks ni bundlers de aplicación; el empaquetado se hace con esbuild.
-- El catálogo de proyectos se consulta en tiempo real contra la API pública de GitHub (`GET /users/<usuario>/repos`).
-- Fuentes, imágenes y videos se incrustan como data-URLs durante el build.
+- **Mis Lukitas** — La app que estoy construyendo ahora. Control de finanzas personales con frases en español, estética de Windows 95 y cuentas por usuario: ingresos, gastos, metas, ahorro y fondo de emergencia. La beta con cuentas ya está en producción.
+- **By Jers** — Tienda de belleza full stack: recorrido 3D, catálogo adaptable, avatar interactivo.
+- **Construmax** — Sitio para una constructora bogotana, con la animación del proceso constructivo.
 
-## Desarrollo local
+## Demo
+
+- Portafolio: <https://portafolio-juan-david-pareja-quinte.vercel.app/>
+- Mis Lukitas: <https://bot-de-finanzas.vercel.app/>
+
+## Cómo correrlo
 
 ```bash
 npm --prefix src/laptop ci
 npm --prefix src/laptop run build
 ```
 
-El comando de build regenera el `index.html` de la raíz a partir de:
+## Próximos pasos
 
-- `src/laptop/index.template.html`
-- `src/laptop/js/*.js`
-- `src/laptop/styles/*.css`
-- `.laptop-work/**` (fuentes, fotos, videos y plantillas)
-
-## Estructura
-
-- `index.html`: build final generado (se commitea).
-- `src/laptop/`: fuente del portafolio.
-- `.laptop-work/`: recursos originales del estudio fotográfico y catálogo.
-
-## Despliegue
-
-- Configuración de despliegue: `vercel.json`, proyecto enlazado en `.vercel/`.
-- El sitio se publica como sitio estático.
+- Llevar Mis Lukitas a las tiendas (App Store / Play Store).
+- Abrir la beta a más gente.
