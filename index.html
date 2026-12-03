@@ -841,7 +841,7 @@ p {
 }
 
 /* styles/responsive.css */
-@media (max-width: 820px), (max-width: 1000px) and (max-height: 570px) {
+@media (max-width: 1024px), (max-height: 1024px) and (orientation: landscape) {
   :root {
     --n: calc(100vw / 430);
   }
@@ -1142,7 +1142,7 @@ p {
   var still = $(".project-still");
   var contact = $("dialog");
   var phone = matchMedia(
-    "(max-width:820px), (max-width:1000px) and (max-height:570px)"
+    "(max-width:1024px), (max-height:1024px) and (orientation:landscape)"
   );
   var motion = matchMedia("(prefers-reduced-motion:reduce)");
 
@@ -1322,9 +1322,9 @@ p {
         $(".frame .script").style.left = vl + pad2 + 52 + "px";
       }
     } else if (next === "hero") {
-      s = Math.min(w / 650, 0.67 * h / 810);
-      x = w / 2 - 748 * s;
-      y = h - 900 * s;
+      s = Math.min(w / 1440, h / 810);
+      x = (w - 1440 * s) / 2;
+      y = (h - 810 * s) / 2;
     } else {
       const compact = h <= 570 && w >= h, navH = 0.022 * h + (compact ? 32 : 42) + 18;
       const uiEnd = compact ? 62 + Math.max(ticketHeight, descHeight) + 8 : 62 + ticketHeight + 18 + Math.max(60, descHeight) + 14;

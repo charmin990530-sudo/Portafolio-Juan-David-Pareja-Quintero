@@ -13,7 +13,7 @@ const trans = $(".trans"),
   still = $(".project-still");
 const contact = $("dialog"),
   phone = matchMedia(
-    "(max-width:820px), (max-width:1000px) and (max-height:570px)",
+    "(max-width:1024px), (max-height:1024px) and (orientation:landscape)",
   );
 const motion = matchMedia("(prefers-reduced-motion:reduce)");
 

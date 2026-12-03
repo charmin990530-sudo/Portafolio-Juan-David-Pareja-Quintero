@@ -40,9 +40,9 @@ function place(next) {
       $(".frame .script").style.left = vl + pad + 52 + "px";
     }
   } else if (next === "hero") {
-    s = Math.min(w / 650, (0.67 * h) / 810);
-    x = w / 2 - 748 * s;
-    y = h - 900 * s;
+    s = Math.min(w / 1440, h / 810);
+    x = (w - 1440 * s) / 2;
+    y = (h - 810 * s) / 2;
   } else {
     const compact = h <= 570 && w >= h,
       navH = 0.022 * h + (compact ? 32 : 42) + 18;
