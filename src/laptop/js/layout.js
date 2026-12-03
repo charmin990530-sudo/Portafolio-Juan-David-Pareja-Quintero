@@ -6,7 +6,8 @@ function place(next) {
   target = next;
   const w = innerWidth,
     h = innerHeight,
-    mobile = phone.matches;
+    mobile = phone.matches,
+    tabletLandscape = w >= 700 && w > h && h <= 1024;
   const u = Math.min(w / 1440, h / 900),
     cover = Math.max(w / 1440, h / 810);
   root.style.setProperty("--n", (mobile ? w / 430 : u) + "px");
@@ -40,9 +41,9 @@ function place(next) {
       $(".frame .script").style.left = vl + pad + 52 + "px";
     }
   } else if (next === "hero") {
-    s = Math.min(w / 1440, h / 810);
+    s = tabletLandscape ? cover : Math.min(w / 1440, h / 810);
     x = (w - 1440 * s) / 2;
-    y = (h - 810 * s) / 2;
+    y = tabletLandscape ? 0 : (h - 810 * s) / 2;
   } else {
     const compact = h <= 570 && w >= h,
       navH = 0.022 * h + (compact ? 32 : 42) + 18;
